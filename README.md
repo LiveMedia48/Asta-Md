@@ -91,16 +91,6 @@ The Live Media is made available under the [GPL-3 license](https://github.com/Li
 - *In that case, I'm not responsible for banning your account.*
 - *Use Live Media at your own risk by keeping this warning in mind.*
 
-## Clone with Live Media banner
-
-To show the Live Media banner first and then Git's real clone progress, run:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/LiveMedia48/LiveMedia48-Template/main/clone-live-media.sh | bash -s -- https://github.com/LiveMedia48/REPOSITORY.git
-```
-
-Replace `REPOSITORY` with this project's name. Works in Kali Linux and Termux. This one-shot command does not install anything or change shell/system settings; it runs only the requested clone.
-
 ## LiveMedia48 clone banner (optional)
 
 In Zsh, run these commands from the cloned repository:
